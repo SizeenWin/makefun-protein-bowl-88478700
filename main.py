@@ -1,2 +1,2 @@
-print("Mix 200g Greek yogurt, one scoop whey, peanut butter, banana, and crushed ice, then top with granola for a 45g-protein bowl in four minutes.")
+print("The robot ate the last mince pie to run a safety test, declared it critically delicious, and left only crumbs as evidence.")
 
