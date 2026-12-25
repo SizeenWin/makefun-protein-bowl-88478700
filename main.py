@@ -1,2 +1,2 @@
-print("Sorry I am late; my commute had a plot twist, my coffee staged a spill, and my keys chose today for hide-and-seek.")
+print("At 2 AM the snacks are gone because past-you ate them at midnight and left me to break the news with this cold light.")
 
