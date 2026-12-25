@@ -1,2 +1,2 @@
-print("I promised less sugar, then celebrated the promise with cake before the gym membership email even arrived.")
+print("I was not too busy; I was scared, and I should have told you I missed you before pride turned silence into distance.")
 
