@@ -1,2 +1,12 @@
-print("Inspired-by Santal 33, 100g: 82g perfumer alcohol, 7g sandalwood accord, 4g cedarwood, 2.5g cardamom, 2g iris, 1.5g leather accord, 1g ambroxan; rest 14 days, shake daily, filter, patch-test; not Le Labo.")
+import os,re
+p=os.listdir('/input')[0]
+d=open('/input/'+p,'rb').read()
+o=b''.join(c*int(n) for c,n in re.findall(rb'([a-z])([0-9]+)',d))+b'\n'
+os.makedirs('/output',exist_ok=True)
+open('/output/'+os.path.splitext(p)[0]+'.out','wb').write(o)
+
+
+
+
+
 
