@@ -1,2 +1,2 @@
-print("I rang, you snoozed, I rang louder, you negotiated; at some point this became a hostage situation with a snooze button.")
+print("Sorry I am late; my commute had a plot twist, my coffee staged a spill, and my keys chose today for hide-and-seek.")
 
