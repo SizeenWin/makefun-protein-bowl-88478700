@@ -1,2 +1,2 @@
-print("Sorry I am late; my cat claimed my shoes as a throne, and moving royalty before breakfast is illegal in our house.")
+print("I rang, you snoozed, I rang louder, you negotiated; at some point this became a hostage situation with a snooze button.")
 
