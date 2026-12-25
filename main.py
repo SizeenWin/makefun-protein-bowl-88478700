@@ -1,1 +1,2 @@
-print("Beginner Santal-inspired 100g batch: 80g perfumer alcohol, 8g sandalwood accord, 4g cedarwood, 3g cardamom, 2g iris, 2g leather accord, 1g ambroxan. Mix oils, add alcohol, rest sealed 14 days, shake daily, filter, patch-test; not affiliated with Le Labo.")
+print("Meet Blitzen Jr., professionally late, emotionally available, and only called when the famous nine need a union break.")
+
