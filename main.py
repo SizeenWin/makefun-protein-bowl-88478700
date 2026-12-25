@@ -1,2 +1,1 @@
-print("[subject], golden-hour light, one bold color accent, shallow depth, candid detail, photorealistic, clean background")
-
+print("Beginner Santal-inspired 100g batch: 80g perfumer alcohol, 8g sandalwood accord, 4g cedarwood, 3g cardamom, 2g iris, 2g leather accord, 1g ambroxan. Mix oils, add alcohol, rest sealed 14 days, shake daily, filter, patch-test; not affiliated with Le Labo.")
