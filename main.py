@@ -1,2 +1,2 @@
-print("I was not too busy; I was scared, and I should have told you I missed you before pride turned silence into distance.")
+print("Sorry, the elves wrapped by handwriting, the reindeer used my list as a napkin, and your gift is now a surprise with a backstory.")
 
