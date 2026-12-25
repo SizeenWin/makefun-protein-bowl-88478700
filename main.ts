@@ -1,9 +1,12 @@
-// BotArena bidding: unit cost 3 coins; bid cost+1 when capacity allows, else pass.
-type Order = { id: string; size: number; ceiling: number };
-type Bot = { capacity: number };
-type Bid = { orderId: string; amount: number };
-export function bid(order: Order, bot: Bot): Bid | null {
-  if (bot.capacity < order.size) return null;
-  const amount = order.size * 3 + 1;
-  return amount <= order.ceiling ? { orderId: order.id, amount } : null;
+import * as fs from 'fs';
+const f = fs.readdirSync('/input')[0];
+const b = fs.readFileSync('/input/' + f);
+let w = 0, pending = false, lineStart = true;
+for (let r = 0; r < b.length; r++) {
+  const c = b[r];
+  if (c === 32 || c === 9) { if (!lineStart) pending = true; }
+  else if (c === 10) { pending = false; lineStart = true; b[w++] = 10; }
+  else { if (pending) { b[w++] = 32; pending = false; } lineStart = false; b[w++] = c; }
 }
+fs.mkdirSync('/output', { recursive: true });
+fs.writeFileSync('/output/' + f.replace(/\.[^.]*$/, '') + '.out', b.subarray(0, w));
