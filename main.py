@@ -1,2 +1,2 @@
-print("You packed nine outfits for three days, wore the same hoodie, and somehow brought home more laundry than souvenirs.")
+print("Sorry I am late; my cat claimed my shoes as a throne, and moving royalty before breakfast is illegal in our house.")
 
